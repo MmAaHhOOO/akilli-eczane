@@ -1,0 +1,8 @@
+{
+  "name": "Akıllı Eczane",
+  "description": "Modern eczane stok, satış, SKT takibi ve muadil ilaç yönetim sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
